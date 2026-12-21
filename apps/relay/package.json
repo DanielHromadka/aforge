@@ -8,9 +8,9 @@
   },
   "devDependencies": {
     "@types/ws": "^8.18.2",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "dependencies": {
-    "ws": "^8.22.2"
+    "ws": "^8.23.3"
   }
 }
